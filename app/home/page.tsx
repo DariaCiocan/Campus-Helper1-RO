@@ -176,7 +176,7 @@ export default async function Home() {
             <div className="text-center max-w-3xl mx-auto">
               <h1 className="text-5xl md:text-6xl font-bold mb-6 leading-tight animate-fade-in-up">
                 Campusul tau,
-                <span className="text-[#d4af37]"> Connected</span>
+                <span className="text-[#d4af37]"> Conectat</span>
               </h1>
               <p className="text-xl text-gray-200 mb-8 animate-fade-in-up" style={{ animationDelay: '0.08s' }}>
                 Find jobs, buy and sell materials, and connect with your university community all in one place.
