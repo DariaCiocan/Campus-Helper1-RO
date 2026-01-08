@@ -179,7 +179,7 @@ export default async function Home() {
                 <span className="text-[#d4af37]"> Conectat</span>
               </h1>
               <p className="text-xl text-gray-200 mb-8 animate-fade-in-up" style={{ animationDelay: '0.08s' }}>
-                Find jobs, buy and sell materials, and connect with your university community all in one place.
+                Gaseste jobs, buy and sell materials, and connect with your university community all in one place.
               </p>
               <div className="animate-fade-in-up" style={{ animationDelay: '0.16s' }}>
                 <HomeHeroActions />
